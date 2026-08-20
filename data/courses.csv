@@ -1,0 +1,7 @@
+CourseCode,CourseName,Department,CreditHours,Instructor,MaxCapacity
+"SE301","Software Engineering & Architecture","SOFTWARE_ENGINEERING",3,"Prof. Martin Fowler",25
+"BA101","Principles of Business & Management","BUSINESS_ADMINISTRATION",3,"Prof. Peter Drucker",50
+"CS101","Introduction to Computer Science","COMPUTER_SCIENCE",4,"Dr. Alan Turing",35
+"CS201","Data Structures & Algorithms","COMPUTER_SCIENCE",4,"Dr. Grace Hopper",30
+"DS101","Introduction to Data Science & ML","DATA_SCIENCE",3,"Dr. Andrew Ng",30
+"MATH201","Linear Algebra & Discrete Math","MATHEMATICS",3,"Dr. John von Neumann",40

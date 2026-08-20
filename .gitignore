@@ -1,0 +1,16 @@
+# Compiled class files
+bin/
+*.class
+sources.txt
+
+# IDE / Editor folders
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+StudentID,FirstName,LastName,Email,Phone,DateOfBirth,Major,Department,EnrollmentYear,Status
+"STU102","Bob","Smith","bob.smith@university.edu","+1-555-0102","2002-08-22","Full Stack Engineering","SOFTWARE_ENGINEERING",2021,"ACTIVE"
+"STU101","Alice","Johnson","alice.johnson@university.edu","+1-555-0101","2003-04-15","Artificial Intelligence","COMPUTER_SCIENCE",2022,"ACTIVE"
+"STU104","David","Kim","david.kim@university.edu","+1-555-0104","2001-01-30","Applied Mathematics","MATHEMATICS",2020,"GRADUATED"
+"STU103","Clara","Rodriguez","clara.r@university.edu","+1-555-0103","2003-11-05","Big Data Analytics","DATA_SCIENCE",2022,"ACTIVE"
+"STU105","Emma","Watson","emma.watson@university.edu","+1-555-0105","2004-06-18","Business Analytics","BUSINESS_ADMINISTRATION",2023,"ACTIVE"
